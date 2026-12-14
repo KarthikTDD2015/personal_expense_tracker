@@ -1,0 +1,54 @@
+============================================================
+        MONTHLY FINANCIAL REPORT - JANUARY 2027
+============================================================
+User               : kavin
+Generated On       : 2026-12-03 11:00:35
+------------------------------------------------------------
+Total Income       : 100 15,000.00 (1 record(s))
+Total Expenses     : 100 0.00 (0 record(s))
+Available Balance  : 100 15,000.00
+Monthly Budget     : Not Configured
+------------------------------------------------------------
+Category-Wise Expense Breakdown:
+  No expense transactions recorded for this period.
+------------------------------------------------------------
+Highest/Lowest Exp : N/A (No expenses available)
+============================================================
+============================================================
+
+============================================================
+        MONTHLY FINANCIAL REPORT - JANUARY 2026
+============================================================
+User               : kavin
+Generated On       : 2026-12-03 22:43:47
+------------------------------------------------------------
+Total Income       : 100 0.00 (0 record(s))
+Total Expenses     : 100 0.00 (0 record(s))
+Available Balance  : 100 0.00
+Monthly Budget     : Not Configured
+------------------------------------------------------------
+Category-Wise Expense Breakdown:
+  No expense transactions recorded for this period.
+------------------------------------------------------------
+Highest/Lowest Exp : N/A (No expenses available)
+============================================================
+============================================================
+
+============================================================
+        MONTHLY FINANCIAL REPORT - DECEMBER 2026
+============================================================
+User               : kavin
+Generated On       : 2026-12-03 22:44:14
+------------------------------------------------------------
+Total Income       : 100 17,000.00 (1 record(s))
+Total Expenses     : 100 0.00 (0 record(s))
+Available Balance  : 100 17,000.00
+Monthly Budget     : Not Configured
+------------------------------------------------------------
+Category-Wise Expense Breakdown:
+  No expense transactions recorded for this period.
+------------------------------------------------------------
+Highest/Lowest Exp : N/A (No expenses available)
+============================================================
+============================================================
+

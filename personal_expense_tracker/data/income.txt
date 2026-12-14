@@ -1,0 +1,2 @@
+INC-1001|15000.00|2027-01-01|Salary|dec salary
+INC-1002|17000.00|2026-12-03|Rent|No description
